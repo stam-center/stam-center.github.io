@@ -122,6 +122,10 @@
   .logo3d { animation:pop 1.4s cubic-bezier(.2,.8,.2,1) both; }
   @keyframes pop { from { opacity:0; transform:scale(.6) rotate(-20deg); } to { opacity:1; transform:none; } }
 
+  .btn.discord svg { width:20px; height:20px; fill:currentColor; }
+  .navdc { display:flex; align-items:center; color:var(--muted); }
+  .navdc svg { width:20px; height:20px; fill:currentColor; transition:color .2s; }
+  .navdc:hover { color:#fff; }
   @media (max-width:860px) {
     nav .links { display:none; }
     .feat .wrap, .feat.rev .wrap { grid-template-columns:1fr; gap:40px; }
@@ -144,6 +148,7 @@
       <a href="#faq">FAQ</a>
     </div>
     <div class="lang"><button data-lang="en" class="on">EN</button><button data-lang="fr">FR</button></div>
+    <a class="navdc" href="https://discord.gg/rGFQqCNqPv" target="_blank" rel="noopener" title="Discord"><svg viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a>
     <a class="navdl" href="#download" data-i18n="nav.dl">Download</a>
   </div>
 </nav>
@@ -256,6 +261,7 @@
     <h2 class="reveal" data-i18n="dl.h">Get Stam Center.</h2>
     <div class="cta reveal">
       <a class="btn primary" id="dlbtn" href="https://github.com/stam-center/stam-center.github.io/releases/latest/download/StamCenter.exe" data-i18n="dl.btn">Download StamCenter.exe</a>
+      <a class="btn ghost discord" href="https://discord.gg/rGFQqCNqPv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span data-i18n="dc.btn">Join the Discord</span></a>
     </div>
     <p class="meta reveal" data-i18n="dl.meta">Free · Windows 10 / 11 (64-bit) · ~78 MB · nothing else to install</p>
     <div class="steps">
@@ -269,6 +275,7 @@
 <section class="faq" id="faq">
   <div class="wrap">
     <h2>FAQ</h2>
+    <details><summary data-i18n="f6.q">Where can I get help?</summary><p data-i18n="f6.a">On the Stam Center Discord: <a href="https://discord.gg/rGFQqCNqPv" style="text-decoration:underline">discord.gg/rGFQqCNqPv</a>. Ask in #aide, report bugs in #bugs, share ideas in #suggestions.</p></details>
     <details><summary data-i18n="f1.q">Is it free?</summary><p data-i18n="f1.a">Yes, completely free. No account, no ads.</p></details>
     <details><summary data-i18n="f2.q">Why does Windows SmartScreen warn me?</summary><p data-i18n="f2.a">The app is not signed with a paid certificate yet, so Windows does not know it. Click “More info” then “Run anyway”. You can also scan the file with your antivirus first.</p></details>
     <details><summary data-i18n="f3.q">Can I get banned with the trainers?</summary><p data-i18n="f3.a">Trainers are for single-player only. Never use them in online modes (GTA Online, multiplayer games): that is against those games’ rules. The optimizer itself never touches games protected by a kernel anti-cheat.</p></details>
@@ -308,7 +315,7 @@
 
   // Traduction française (l'anglais est le texte par défaut de la page).
   const FR = {
-    'strip':'Compatible avec','nav.set':'Réglages PC',
+    'strip':'Compatible avec','dc.btn':'Rejoindre le Discord','f6.q':'Où trouver de l’aide ?','f6.a':'Sur le Discord de Stam Center : <a href="https://discord.gg/rGFQqCNqPv" style="text-decoration:underline">discord.gg/rGFQqCNqPv</a>. Pose tes questions dans #aide, signale les bugs dans #bugs, propose tes idées dans #suggestions.','nav.set':'Réglages PC',
     'set.eye':'Réglages PC','set.h':'Windows, NVIDIA, AMD.<br>Bien réglés en un clic.','set.p':'Un score, un gros bouton « Tout optimiser », une ligne courte par réglage : fréquence d’écran, Mode Jeu, VRR, planification GPU, accélération de la souris. Tout se remet d’un clic.',
     'set.b1':'Fréquence d’écran et interrupteurs Windows','set.b2':'Pilote réglé pendant les parties','set.b3':'Conseils Radeon et nettoyage des restes',
     'nav.opt':'Optimisation','nav.tr':'Trainers','nav.tips':'Conseils','nav.dl':'Télécharger',
